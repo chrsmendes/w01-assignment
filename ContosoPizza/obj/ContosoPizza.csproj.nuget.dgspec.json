@@ -1,0 +1,76 @@
+{
+  "format": 1,
+  "restore": {
+    "/home/christopher/byu/cse325/w01-assignment/ContosoPizza/ContosoPizza.csproj": {}
+  },
+  "projects": {
+    "/home/christopher/byu/cse325/w01-assignment/ContosoPizza/ContosoPizza.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/home/christopher/byu/cse325/w01-assignment/ContosoPizza/ContosoPizza.csproj",
+        "projectName": "ContosoPizza",
+        "projectPath": "/home/christopher/byu/cse325/w01-assignment/ContosoPizza/ContosoPizza.csproj",
+        "packagesPath": "/home/christopher/.nuget/packages/",
+        "outputPath": "/home/christopher/byu/cse325/w01-assignment/ContosoPizza/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/christopher/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.200"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Swashbuckle.AspNetCore": {
+              "target": "Package",
+              "version": "[6.6.2, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/home/christopher/.dotnet/sdk/10.0.203/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
